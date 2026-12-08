@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:canyon",
+  "config": {
+    "probability": 0.03,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "above_bottom": -10
+      },
+      "max_inclusive": {
+        "absolute": 280
+      }
+    },
+    "yScale": 3.0,
+    "lava_level": {
+      "above_bottom": 8
+    },
+    "horizontal_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "value": 1.0
+    },
+    "vertical_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "value": 1.0
+    }
+  }
+}
